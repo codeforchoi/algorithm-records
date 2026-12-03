@@ -25,10 +25,10 @@ public class Q1244 {
             // 남학생인 경우
             if(gender == 1) {
                 for(int j = number; j <= N; j += number) {
-                    switches[j] = 1 - switches[j];
+                    switches[j] ^= 1;
                 }
             } else { // 여학생인 경우
-                switches[number] = 1 - switches[number];
+                switches[number] ^= 1;
                 int left = number - 1;
                 int right = number + 1;
 
